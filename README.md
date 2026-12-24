@@ -12,8 +12,8 @@
 ---
 
 ### 🚀 Sobre Mim
-- 🔭 Atualmente trabalhando em [ABNMO Backend](https://github.com/ipecode-br/abnmo-backend) - Sistema de gerenciamento com Nestjs
-- 🌱 Aprendendo **NestJS Avançado, .NET e Angular**
+- 🔭 Atualmente estudando Design Systems e AI Skills
+- 🌱 Aprendendo **Angular e Ionic com Arch Hexagonal, SpringBoot com integrações com IA**
 - 💬 Pergunte-me sobre **Angular, NestJS e Java**
 - ⚡ Curiosidade: **Viciado em animes e café ☕**
 
